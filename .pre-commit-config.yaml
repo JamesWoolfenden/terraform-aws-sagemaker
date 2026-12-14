@@ -53,7 +53,7 @@ repos:
     hooks:
       - id: actionlint
   - repo: https://github.com/jameswoolfenden/ghat
-    rev: 783f1adff1b67e121f0a3af745979b0ccab69e11 # v0.1.31
+    rev: 1c452cbb3272b85ea33c9990e6708305ccaf9d38 # v0.1.64
     hooks:
       - id: ghat-go
       - id: ghat-go-sift
